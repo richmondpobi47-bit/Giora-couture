@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giora Couture</title>
+
+    <style>
+        /* GENERAL STYLING */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background-color: #fafafa;
+            color: #333;
+        }
+
+        header {
+            background: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: gold;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1521335629791-ce4aec67dd53') no-repeat center/cover;
+            height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h2 {
+            font-size: 50px;
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+        }
+
+        /* COLLECTION SECTION */
+        .collection {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .collection h2 {
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        .card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            padding: 15px;
+        }
+
+        /* ABOUT */
+        .about {
+            padding: 50px;
+            background: #f0f0f0;
+            text-align: center;
+        }
+
+        /* CONTACT */
+        .contact {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .contact p {
+            font-size: 18px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>GIORA COUTURE</h1>
+    <p>Luxury Fashion in Ghana</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#collection">Collection</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Elegance Redefined</h2>
+</section>
+
+<section class="collection" id="collection">
+    <h2>Our Fashion Collection</h2>
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1495121605193-b116b5b09a9b">
+            <h3>Elegant Dresses</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b">
+            <h3>Casual Wear</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+            <h3>Luxury Outfits</h3>
+        </div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Giora Couture</h2>
+    <p>
+        Giora Couture is a premium fashion brand based in Accra, Oyarefa, Ghana.
+        We specialize in modern, elegant, and culturally inspired clothing that
+        defines style and confidence.
+    </p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Phone:</strong> +233 534586692</p>
+    <p><strong>Location:</strong> Accra, Oyarefa, Ghana</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Giora Couture. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
